@@ -59,7 +59,7 @@
     "sass-loader": "12.1.0",
     "scrolltofixed": "1.0.6",
     "smoothscroll-polyfill": "0.3.4",
-    "svgo": "2.7.0",
+    "svgo": "2.8.2",
     "svgo-loader": "3.0.0",
     "tslib": "2.2.0",
     "url-loader": "^4.0.0",
